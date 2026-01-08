@@ -1,0 +1,5 @@
+sent= input("enter your sentence")
+print("your sentence is:"+ sent)
+word1 =input("enter the word to replace")
+word2 =input("replace with?")
+print(sent.replace(word1,word2))
